@@ -26,7 +26,7 @@
 
 ### Claude Code の場合（いずれか1つでOK）
 
-**方法A — skills CLI（おすすめ・Node.js がある場合）**
+**方法A — skills CLI（おすすめ）**
 
 [skills.sh](https://skills.sh) のCLIで1行です。Claude Code 以外のエージェント（Codex, Cursor 等）にも対応しています。
 
@@ -34,7 +34,13 @@
 npx skills add wenguangzhao/starter-guide
 ```
 
-**方法B — インストールスクリプト（Node.js 不要）**
+以後のアップデートも1行です（インストール元と内容ハッシュが記録されているため、新しいバージョンがあるときだけ更新されます）：
+
+```bash
+npx skills update
+```
+
+**方法B — インストールスクリプト（Node.js が入っていない場合の代替）**
 
 Windows（PowerShell を開いて貼り付け）:
 
@@ -48,11 +54,16 @@ macOS / Linux:
 curl -fsSL https://raw.githubusercontent.com/wenguangzhao/starter-guide/main/install.sh | bash
 ```
 
+アップデートするときは、同じコマンドをもう一度実行してください（最新版で上書きされます）。
+
 **方法C — 手動コピー**
 
 `skills/uchiawase-first/` フォルダを、そのまま自分の PC の
 `~/.claude/skills/uchiawase-first/`（Windows は `C:\Users\<名前>\.claude\skills\uchiawase-first\`）
 にコピーするだけです。
+
+> **注意**：方法は1つに統一してください。方法B・Cで入れたスキルは
+> `npx skills update` の管理対象外です（CLI は自分でインストールしたものだけを追跡します）。
 
 ## 導入後の使い方
 
